@@ -3,6 +3,7 @@ Open a terminal. Enter each of the following lines:
 ```bash
 sudo apt update
 sudo apt upgrade
+reboot
 ```
 
 If prompted, input a `y` to continue with operation
